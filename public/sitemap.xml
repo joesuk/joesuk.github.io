@@ -2,26 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>joesuk.github.io/homepage/</loc>
+    <loc>//localhost:1313/homepage/</loc>
   </url><url>
-    <loc>joesuk.github.io/categories/</loc>
+    <loc>//localhost:1313/categories/</loc>
   </url><url>
-    <loc>joesuk.github.io/review/</loc>
+    <loc>//localhost:1313/review/</loc>
   </url><url>
-    <loc>joesuk.github.io/podcast/</loc>
+    <loc>//localhost:1313/podcast/</loc>
   </url><url>
-    <loc>joesuk.github.io/</loc>
+    <loc>//localhost:1313/</loc>
   </url><url>
-    <loc>joesuk.github.io/misc/</loc>
+    <loc>//localhost:1313/misc/</loc>
   </url><url>
-    <loc>joesuk.github.io/papers/</loc>
+    <loc>//localhost:1313/papers/</loc>
   </url><url>
-    <loc>joesuk.github.io/series/</loc>
+    <loc>//localhost:1313/series/</loc>
   </url><url>
-    <loc>joesuk.github.io/tags/</loc>
+    <loc>//localhost:1313/tags/</loc>
   </url><url>
-    <loc>joesuk.github.io/talks/</loc>
+    <loc>//localhost:1313/talks/</loc>
   </url><url>
-    <loc>joesuk.github.io/teaching/</loc>
+    <loc>//localhost:1313/teaching/</loc>
   </url>
 </urlset>
