@@ -1,0 +1,12 @@
+{{- if .Site.Copyright }}
+<footer>
+{{ with .Site.Copyright }}{{ . | markdownify }}{{ end }}
+{{- if not hugo.IsServer }}
+{{- template "_internal/google_analytics.html" . }}
+{{- end }}
+</footer>
+{{- else }}
+{{- if not hugo.IsServer }}
+{{- template "_internal/google_analytics.html" . }}
+{{- end }}
+{{- end -}}

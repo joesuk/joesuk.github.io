@@ -5,9 +5,9 @@
 	<link rel="shortcut icon" sizes="192x192" href="//localhost:1313/favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <meta charset="UTF-8">
-<title>Preprints and Publications | Joe Suk</title>
+<title>Papers | Joe Suk</title>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="generator" content="Hugo 0.163.3">
+<meta name="generator" content="Hugo 0.164.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="keywords" content="hugo, vitae, theme, static">
 <link rel="stylesheet" type="text/css" media="screen" href="//localhost:1313/css/normalize.css" />
@@ -32,18 +32,16 @@ document.addEventListener("DOMContentLoaded", function() {
   );
 });
 </script>
-
-
-
+<link rel="stylesheet" type="text/css" media="screen" href="//localhost:1313/css/fonts.css"><link rel="stylesheet" type="text/css" media="screen" href="//localhost:1313/css/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&display=swap">
 
 
 <meta property="og:url" content="//localhost:1313/papers/">
 	<meta property="og:site_name" content="Joe Suk">
-	<meta property="og:title" content="Preprints and Publications">
-	<meta property="og:description" content="On the Optimization Dynamics of RLVR: Gradient Gap and Step Size Thresholds.
-Joe Suk, Yaqi Duan.
-NeurIPS 2025 Workshop on Foundations of Reasoning in Language Models
-An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
+	<meta property="og:title" content="Papers">
+	<meta property="og:description" content="An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
 Joe Suk, Samory Kpotufe.
 In Submission
 [code]
@@ -54,16 +52,21 @@ ICML 2025
 Adaptive Smooth Non-Stationary Bandits
 Joe Suk.
 SIAM Journal on Mathematics of Data Science (SIMODS)
+[code]
+Non-Stationary Dueling Bandits Under a Weighted Borda Criterion
+Joe Suk, Arpit Agarwal.
+Transactions on Machine Learning Research (TMLR)
+(“Featured Certification”, ICLR 2025 Journal-to-Conference Track).
+When Can We Track Significant Preference Shifts in Dueling Bandits?
+Joe Suk, Arpit Agarwal.
+NeurIPS 2023
 [code]">
 	<meta property="og:locale" content="en_us">
 	<meta property="og:type" content="article">
 
 	<meta name="twitter:card" content="summary">
-	<meta name="twitter:title" content="Preprints and Publications">
-	<meta name="twitter:description" content="On the Optimization Dynamics of RLVR: Gradient Gap and Step Size Thresholds.
-Joe Suk, Yaqi Duan.
-NeurIPS 2025 Workshop on Foundations of Reasoning in Language Models
-An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
+	<meta name="twitter:title" content="Papers">
+	<meta name="twitter:description" content="An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
 Joe Suk, Samory Kpotufe.
 In Submission
 [code]
@@ -74,14 +77,19 @@ ICML 2025
 Adaptive Smooth Non-Stationary Bandits
 Joe Suk.
 SIAM Journal on Mathematics of Data Science (SIMODS)
+[code]
+Non-Stationary Dueling Bandits Under a Weighted Borda Criterion
+Joe Suk, Arpit Agarwal.
+Transactions on Machine Learning Research (TMLR)
+(“Featured Certification”, ICLR 2025 Journal-to-Conference Track).
+When Can We Track Significant Preference Shifts in Dueling Bandits?
+Joe Suk, Arpit Agarwal.
+NeurIPS 2023
 [code]">
 
 
-	<meta itemprop="name" content="Preprints and Publications">
-	<meta itemprop="description" content="On the Optimization Dynamics of RLVR: Gradient Gap and Step Size Thresholds.
-Joe Suk, Yaqi Duan.
-NeurIPS 2025 Workshop on Foundations of Reasoning in Language Models
-An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
+	<meta itemprop="name" content="Papers">
+	<meta itemprop="description" content="An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees.
 Joe Suk, Samory Kpotufe.
 In Submission
 [code]
@@ -92,8 +100,16 @@ ICML 2025
 Adaptive Smooth Non-Stationary Bandits
 Joe Suk.
 SIAM Journal on Mathematics of Data Science (SIMODS)
+[code]
+Non-Stationary Dueling Bandits Under a Weighted Borda Criterion
+Joe Suk, Arpit Agarwal.
+Transactions on Machine Learning Research (TMLR)
+(“Featured Certification”, ICLR 2025 Journal-to-Conference Track).
+When Can We Track Significant Preference Shifts in Dueling Bandits?
+Joe Suk, Arpit Agarwal.
+NeurIPS 2023
 [code]">
-	<meta itemprop="wordCount" content="179">
+	<meta itemprop="wordCount" content="153">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 <script defer>
 document.addEventListener('DOMContentLoaded', () => {
@@ -213,11 +229,6 @@ document.addEventListener('DOMContentLoaded', function() {
                       </a>
                     </li>
 
-              <li>
-                <button id="dark-mode" aria-label="Switch Dark Mode">
-                  <span title="Switch Dark Mode" class="icons fas fa-moon faicon" aria-hidden="true"></span>
-                </button>
-              </li>
             </ul>
           </nav>
         </div>
@@ -230,7 +241,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <nav>
       <ul>
         <li><a href="//localhost:1313/">home</a></li>
-        <li><a href="//localhost:1313/papers">papers</a></li>
+        <li><a href="//localhost:1313/papers" class="active" aria-current="page">papers</a></li>
         <li><a href="//localhost:1313/teaching">teaching</a></li>
         <li><a href="//localhost:1313/misc">misc</a></li>
       </ul>
@@ -240,26 +251,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <main>
 <div class="post" dir="auto">
 <article>
-<div class="post-header">
-<div class="matter" dir="auto">
-<h1 class="title">Preprints and Publications</h1>
-<p class="post-meta" dir="auto">
-<span class="post-meta">
-
-
-
-</span>
-
-</p>
-</div>
-</div>
 <div class="markdown">
 <ol>
-<li>
-<p><a href="https://arxiv.org/pdf/2510.08539" target="_blank">On the Optimization Dynamics of RLVR: Gradient Gap and Step Size Thresholds</a>.<br>
-Joe Suk, Yaqi Duan.<br>
-<em>NeurIPS 2025 Workshop on Foundations of Reasoning in Language Models</em></p>
-</li>
 <li>
 <p><a href="https://arxiv.org/abs/2512.11052" target="_blank">An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees</a>.<br>
 Joe Suk, Samory Kpotufe.<br>
@@ -322,7 +315,6 @@ Joe Suk, Samory Kpotufe.<br>
 </div>
 </article>
 </div>
-</main><script src="//localhost:1313/js/dark-mode.js"></script>
-
+</main>
 </body>
 </html>

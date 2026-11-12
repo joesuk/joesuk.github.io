@@ -4,6 +4,7 @@ layout = "single"
 nodate = true
 nofeed = true
 hidden = false
+hidetitle = true
 +++
 
 As teaching assistant/grader:

@@ -1,0 +1,9 @@
+/* Site-wide font: Golos Text everywhere except code blocks. Loaded after the theme CSS. */
+
+body, p, ul, ol, li, a, h1, h2, h3, h4, h5, h6, nav, footer, table, td, th, input, button, select, textarea {
+  font-family: 'Golos Text', 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+b, strong { font-family: 'Golos Text', 'Helvetica Neue', Arial, sans-serif !important; font-weight: 700; }
+
+code, pre, kbd, samp { font-family: 'Roboto Mono', 'Lucida Console', Monaco, monospace !important; }

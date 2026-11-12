@@ -30,7 +30,7 @@ googleAnalytics = ""
 	#description = " "
 
 	# Add pagetitle to homepage <title> tag
-	pagetitle = " "
+	#pagetitle = " "
 
 	# Add a subtitle to your website
 	#subtitle = ""
@@ -54,7 +54,7 @@ googleAnalytics = ""
 	#disableTaxoTypes = [""]
 
 	# Custom CSS applied to default styles. (Path could be "static/css/")
-	#customcss = "css/custom.css"
+	customcss = ["css/fonts.css", "css/site.css"]
 
 	# Show reading time on a post
 	readingTime = false
