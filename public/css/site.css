@@ -68,9 +68,9 @@ header nav { text-align: left; }
 
 /* Accent colour: dark blue instead of the theme purple */
 :root {
-  --title-color: #1E40AF;
-  --link-color: #1E40AF;
-  --primary-purple: #1E40AF;
+  --title-color: #000080;
+  --link-color: #000080;
+  --primary-purple: #000080;
 }
 
 /* Main menu (home / papers / teaching / misc) */
@@ -94,7 +94,7 @@ body { margin: 20px auto 0 48px !important; }
 /* Light green box around the main menu */
 #mainmenu nav {
   border: none !important;
-  background: #d5f7e1;
+  background: #c0dcc0;
   border-radius: 10px;
   padding: .45rem 1rem !important;
   display: block;
@@ -121,3 +121,6 @@ body { max-width: 1090px !important; }
     overflow-wrap: normal;
   }
 }
+
+/* Active page and hover: Windows 95 desktop teal */
+:root { --hover-color: #008080; }
